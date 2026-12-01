@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -112,7 +113,14 @@ export default {
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
     quantity: 'Qty',
+    submittedOrders: 'Submitted Orders',
+    leadTime: 'Delivery Lead Time',
+    expectedDelivery: 'Expected Delivery',
+    noSubmittedOrders: 'No restock orders have been submitted yet',
+    daysValue: '{count} days',
     table: {
+      submittedDate: 'Submitted',
+      totalCost: 'Total Cost',
       orderNumber: 'Order Number',
       orderId: 'Order ID',
       orderDate: 'Order Date',
@@ -204,6 +212,7 @@ export default {
     shipped: 'Shipped',
     processing: 'Processing',
     backordered: 'Backordered',
+    submitted: 'Submitted',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
     adequate: 'Adequate'
@@ -309,6 +318,42 @@ export default {
     english: 'English',
     japanese: 'Japanese',
     selectLanguage: 'Select Language'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan a restock order for items with rising demand within your budget',
+    budget: 'Budget',
+    budgetLabel: 'Restocking budget',
+    remaining: 'Remaining Budget',
+    totalCost: 'Total Cost',
+    leadTime: 'Order Lead Time',
+    days: '{count} days',
+    selectedCount: '{selected} of {total} items selected',
+    recommendedItems: 'Recommended Items',
+    emptyState: 'The current budget cannot afford any recommended items. Increase the budget to see recommendations.',
+    selectItem: 'Select {sku}',
+    table: {
+      select: 'Select',
+      sku: 'SKU',
+      name: 'Item Name',
+      supplier: 'Supplier',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineCost: 'Line Cost',
+      leadTime: 'Lead Time (days)'
+    },
+    placeOrder: 'Place Order',
+    placing: 'Placing Order...',
+    successTitle: 'Order placed',
+    successOrderId: 'Order ID',
+    successTotal: 'Total',
+    successLeadTime: 'Lead time',
+    expectedDelivery: 'Expected delivery',
+    viewOrders: 'View submitted orders',
+    errorFallback: 'Failed to place order',
+    loadError: 'Failed to load demand data'
   },
 
   // Common
