@@ -21,6 +21,15 @@ def client():
         yield test_client
 
 
+@pytest.fixture(autouse=True)
+def reset_restock_orders():
+    """Clear in-memory restock orders after each test so state does not leak."""
+    from mock_data import restock_orders
+    restock_orders.clear()
+    yield
+    restock_orders.clear()
+
+
 @pytest.fixture
 def sample_inventory_item():
     """Sample inventory item for testing."""
